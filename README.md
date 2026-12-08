@@ -114,9 +114,9 @@ plt.show()
 
 ## Program Developed By
 
-**Name:** MIDHUN S
+**Name:** ADITHYA M
 
-**Register No:** 212224230158
+**Register No:** 212224230008
 
 ## Output
 
@@ -125,7 +125,7 @@ plt.show()
 - A text image containing characters is displayed.
 - The image serves as the input for morphological processing.
 
-<img width="628" height="397" alt="image" src="https://github.com/user-attachments/assets/6877b066-9e70-4917-a900-3bafa56cdc16" />
+<img width="515" height="320" alt="image" src="https://github.com/user-attachments/assets/20f162e8-9bb7-4e95-a005-6c785f6f1770" />
 
 
 
@@ -136,7 +136,7 @@ plt.show()
 - The thickness of the characters is reduced.
 - Object boundaries shrink inward.
 
-<img width="621" height="392" alt="image" src="https://github.com/user-attachments/assets/8d94d93a-a789-48db-b395-40ddc3602fe7" />
+<img width="515" height="320" alt="image" src="https://github.com/user-attachments/assets/776822a5-6b45-4710-bf7d-bc43d5f96644" />
 
 
 
@@ -148,7 +148,8 @@ plt.show()
 - The thickness of the characters increases.
 - Object boundaries expand outward.
 
-<img width="620" height="392" alt="image" src="https://github.com/user-attachments/assets/c7cf02c3-be9c-4f1e-af74-aa9b33897755" />
+<img width="515" height="320" alt="image" src="https://github.com/user-attachments/assets/90086a62-9d9a-400e-a223-4063dfcf641f" />
+
 
 
 
